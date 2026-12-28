@@ -1,0 +1,22 @@
+[
+  {
+    "id": "B01",
+    "op": "visitor",
+    "value": "V01"
+  },
+  {
+    "id": "B02",
+    "op": "search",
+    "value": "none"
+  },
+  {
+    "id": "B03",
+    "op": "clear",
+    "value": null
+  },
+  {
+    "id": "B04",
+    "op": "visitor",
+    "value": "V02"
+  }
+]

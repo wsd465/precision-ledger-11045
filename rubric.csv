@@ -1,0 +1,18 @@
+﻿检查编号,需求编号,类别,输入,操作,达标判据,容差,参考实现实测,证据或复验脚本（相对题包根目录）,失败条件（任一即否）,通过（是/否）
+UI1366,R1、R5,视觉,input/wire-1366.svg,Chrome 视口 1366×768。核对初始与操作态,核对核算条件与指标｜逐行耗时与精度开关｜可访问明细和回读。文字可读，图层不遮挡，页面不横向溢出,页面宽度超出 0 px，SVG 文字边界舍入 ≤ 2 px,全页截图 1366×1375、1366×1273，宽度与文字边界断言通过,evidence/start-1366.png | evidence/active-1366.png,任一关键控件被裁切、标签重叠或横向溢出即否,是
+UI390,R1、R5,视觉,input/wire-390.svg,Chrome 视口 390×844。核对初始与操作态,核对核算条件与指标｜逐行耗时与精度开关｜可访问明细和回读。文字可读，图层不遮挡，页面不横向溢出,页面宽度超出 0 px，SVG 文字边界舍入 ≤ 2 px,全页截图 390×2243、390×1867，宽度与文字边界断言通过,evidence/start-390.png | evidence/active-390.png,任一关键控件被裁切、标签重叠或横向溢出即否,是
+BAD,R4,异常,input/invalid.csv,展开导入与异常检查，载入异常样本，比较前后状态,提示 time，旧数据与选择不变,0 个状态差异,两档浏览器均拒绝 time，状态深比较通过,tests/verify.cjs,覆盖了原数据或没有指出字段,是
+CSV,R1、R2、R3,交互,input/traffic.csv,筛出桌面端，切到原文，执行导出后重读。下载 CSV，再在导入面板中选择刚才的文件。 下载当前 CSV 并用文件选择器重新导入。,导出与重读的编号序列、耗时原文和缺测位置一致,逐字符一致，NA 表示缺测,"R01,R04,R02,R08 12.3400|17.009500|0|5.2",tests/verify.cjs | evidence/active-390.png,顺序、尾零、缺测或实际行数变化,是
+CASE,R1、R2、R3,综合定量,input/traffic.csv,筛出桌面端，切到原文，执行导出后重读。下载 CSV，再在导入面板中选择刚才的文件。,顺序为 R01、R04、R02、R08，毫秒文本依次为 12.3400、17.009500、0、5.2，显示均值 8.64 ms。,显示均值四舍五入到 0.01 ms，原始文本不变,"R01,R04,R02,R08 依次对应 12.3400、17.009500、0、5.2。用四个原值求平均为 8.637375 ms，保留两位为 8.64 ms。",evidence/events.json | evidence/active-1366.png | tests/verify.cjs,核心操作缺失、与判据不符或重复执行改变结论,是
+B01,R2、R6,定量,input/baseline.json,按序执行至 B01，筛选访客 V01,"pv=3，uv=1，sessions=2，ids=R01,R02,R03",精确匹配,"pv=3，uv=1，sessions=2，ids=R01,R02,R03",evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+B02,R2、R6,定量,input/baseline.json,按序执行至 B02，输入搜索词 none,pv=0，uv=0，sessions=0,精确匹配,pv=0，uv=0，sessions=0,evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+B03,R2、R6,定量,input/baseline.json,按序执行至 B03，清空筛选,pv=10,精确匹配,pv=10,evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+B04,R2、R6,定量,input/baseline.json,按序执行至 B04，筛选访客 V02,pv=2，sessions=2,精确匹配,pv=2，sessions=2,evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+V01,R3、R6,功能,input/variation.json,按序执行至 V01，切换来源 桌面端,"ids=R01,R04,R02,R08",精确匹配,"ids=R01,R04,R02,R08",evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+V02,R3、R6,功能,input/variation.json,按序执行至 V02，切换精度,values=12.3400|17.009500|0|5.2,精确匹配,values=12.3400|17.009500|0|5.2,evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+V03,R3、R6,功能,input/variation.json,按序执行至 V03，导出后重读,roundtrip=一致,精确匹配,roundtrip=一致,evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+V04,R3、R6,功能,input/variation.json,按序执行至 V04，筛选访客 V01,values=12.3400|0,精确匹配,values=12.3400|0,evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+V05,R3、R6,定量,input/variation.json,按序执行至 V05，清空筛选,pv=10,精确匹配,pv=10,evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+V06,R3、R6,功能,input/variation.json,按序执行至 V06，跨日样本,values=12.3400|0|NA,精确匹配,values=12.3400|0|NA,evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+NEG,R6,异常,tests/fault.json,先改变基准第二步输入，再恢复输入并开启错误判据,两次都定位 B02，错误判据显示首个字段,步骤和字段精确相同,输入变更定位 B02，错误判据定位 B02 / pv，实得 0,evidence/events.json | tests/verify.cjs,错误未被捕获或定位错位,是
+RUN,R6,运行,全新浏览器上下文,运行 tests/verify.cjs，按两档视口操作，基准和变更各回放两遍,不依赖外网，无控制台错误，两轮一致,外连与错误数均为 0,external requests=0 console errors=0 PASS，两组 stable=true,evidence/events.json | tests/verify.cjs,启动失败、依赖外网、控制台报错或回放不一致,是

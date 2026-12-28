@@ -1,0 +1,32 @@
+[
+  {
+    "id": "V01",
+    "op": "channel",
+    "value": "桌面端"
+  },
+  {
+    "id": "V02",
+    "op": "precision",
+    "value": null
+  },
+  {
+    "id": "V03",
+    "op": "compare",
+    "value": null
+  },
+  {
+    "id": "V04",
+    "op": "visitor",
+    "value": "V01"
+  },
+  {
+    "id": "V05",
+    "op": "clear",
+    "value": null
+  },
+  {
+    "id": "V06",
+    "op": "example",
+    "value": null
+  }
+]

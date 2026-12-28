@@ -1,0 +1,306 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="2243" viewBox="0 0 390 2243" font-family="Segoe UI, Microsoft YaHei, sans-serif">
+<title>访问核算簿 · 390 像素布局</title>
+<g id="paper">
+<title>背景</title>
+<rect width="100%" height="100%" fill="#f1f4f8"/>
+</g>
+<g id="grid">
+<title>容器与区域</title>
+<rect x="0" y="0" width="390" height="69" rx="0" fill="#ffffff" stroke="#d5dfe9"/>
+<rect x="16" y="191.23" width="358" height="408.45" rx="12" fill="#ffffff" stroke="#d5dfe9"/>
+<rect x="16" y="615.69" width="115.33" height="71.94" rx="12" fill="#713d7f" stroke="#d5dfe9"/>
+<rect x="137.33" y="615.69" width="115.33" height="71.94" rx="12" fill="#ffffff" stroke="#d5dfe9"/>
+<rect x="258.66" y="615.69" width="115.34" height="71.94" rx="12" fill="#ffffff" stroke="#d5dfe9"/>
+<rect x="16" y="703.63" width="358" height="128.38" rx="12" fill="#ffffff" stroke="#d5dfe9"/>
+<rect x="16" y="848" width="358" height="513.95" rx="12" fill="#ffffff" stroke="#d5dfe9"/>
+<rect x="181" y="863" width="178" height="30.14" rx="12" fill="#f0d7fa" stroke="#d5dfe9"/>
+<rect x="31" y="1279.58" width="328" height="67.38" rx="12" fill="#f0d7fa" stroke="#d5dfe9"/>
+<rect x="16" y="1377.95" width="358" height="720.73" rx="12" fill="#ffffff" stroke="#d5dfe9"/>
+<rect x="16" y="2114.69" width="358" height="51.69" rx="12" fill="#ffffff" stroke="#d5dfe9"/>
+</g>
+<g id="table">
+<title>数据表结构</title>
+<rect x="31" y="1478.09" width="64.98" height="35.09" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="95.98" y="1478.09" width="82" height="35.09" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="177.98" y="1478.09" width="37.3" height="35.09" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="215.28" y="1478.09" width="82" height="35.09" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="297.28" y="1478.09" width="61.72" height="35.09" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="31" y="1513.19" width="64.98" height="57" rx="0" fill="#f0d7fa" stroke="#d6dfe8"/>
+<rect x="95.98" y="1513.19" width="82" height="57" rx="0" fill="#f0d7fa" stroke="#d6dfe8"/>
+<rect x="177.98" y="1513.19" width="37.3" height="57" rx="0" fill="#f0d7fa" stroke="#d6dfe8"/>
+<rect x="215.28" y="1513.19" width="82" height="57" rx="0" fill="#f0d7fa" stroke="#d6dfe8"/>
+<rect x="297.28" y="1513.19" width="61.72" height="57" rx="0" fill="#f0d7fa" stroke="#d6dfe8"/>
+<rect x="31" y="1570.19" width="64.98" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="95.98" y="1570.19" width="82" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="177.98" y="1570.19" width="37.3" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="215.28" y="1570.19" width="82" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="297.28" y="1570.19" width="61.72" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="31" y="1627.19" width="64.98" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="95.98" y="1627.19" width="82" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="177.98" y="1627.19" width="37.3" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="215.28" y="1627.19" width="82" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="297.28" y="1627.19" width="61.72" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="31" y="1684.19" width="64.98" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="95.98" y="1684.19" width="82" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="177.98" y="1684.19" width="37.3" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="215.28" y="1684.19" width="82" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="297.28" y="1684.19" width="61.72" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="31" y="1741.19" width="64.98" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="95.98" y="1741.19" width="82" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="177.98" y="1741.19" width="37.3" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="215.28" y="1741.19" width="82" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="297.28" y="1741.19" width="61.72" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="31" y="1798.19" width="64.98" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="95.98" y="1798.19" width="82" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="177.98" y="1798.19" width="37.3" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="215.28" y="1798.19" width="82" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="297.28" y="1798.19" width="61.72" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="31" y="1855.19" width="64.98" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="95.98" y="1855.19" width="82" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="177.98" y="1855.19" width="37.3" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="215.28" y="1855.19" width="82" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="297.28" y="1855.19" width="61.72" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="31" y="1912.19" width="64.98" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="95.98" y="1912.19" width="82" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="177.98" y="1912.19" width="37.3" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="215.28" y="1912.19" width="82" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="297.28" y="1912.19" width="61.72" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="31" y="1969.19" width="64.98" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="95.98" y="1969.19" width="82" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="177.98" y="1969.19" width="37.3" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="215.28" y="1969.19" width="82" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="297.28" y="1969.19" width="61.72" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="31" y="2026.19" width="64.98" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="95.98" y="2026.19" width="82" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="177.98" y="2026.19" width="37.3" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="215.28" y="2026.19" width="82" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+<rect x="297.28" y="2026.19" width="61.72" height="57" rx="0" fill="#ffffff" stroke="#d6dfe8"/>
+</g>
+<g id="controls">
+<title>交互控件</title>
+<rect x="324" y="14" width="50" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="195" y="206.23" width="78" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="281" y="206.23" width="78" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="31" y="285.38" width="160" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<text x="40" y="310.38" font-size="13" font-weight="400" fill="#485b71" textLength="52" lengthAdjust="spacingAndGlyphs">全部来源</text>
+<rect x="199" y="285.38" width="160" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<text x="208" y="310.38" font-size="13" font-weight="400" fill="#485b71" textLength="52" lengthAdjust="spacingAndGlyphs">全部访客</text>
+<rect x="31" y="357.52" width="328" height="41.25" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<text x="40" y="382.52" font-size="13" font-weight="400" fill="#485b71" textLength="65" lengthAdjust="spacingAndGlyphs">输入关键词</text>
+<rect x="31" y="437.91" width="184" height="43.25" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<text x="40" y="462.91" font-size="13" font-weight="400" fill="#485b71" textLength="168" lengthAdjust="spacingAndGlyphs">年 / 月 / 日　时 : 分</text>
+<rect x="31" y="513.3" width="184" height="43.25" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<text x="40" y="538.3" font-size="13" font-weight="400" fill="#485b71" textLength="168" lengthAdjust="spacingAndGlyphs">年 / 月 / 日　时 : 分</text>
+<rect x="181" y="718.63" width="92" height="40" rx="7" fill="#713d7f" stroke="#b1c1ce"/>
+<rect x="281" y="718.63" width="78" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="251.84" y="1392.95" width="107.16" height="40" rx="7" fill="#713d7f" stroke="#b1c1ce"/>
+<rect x="34" y="1521.69" width="46.27" height="40" rx="7" fill="#713d7f" stroke="#b1c1ce"/>
+<rect x="34" y="1578.69" width="46.27" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="34" y="1635.69" width="46.27" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="34" y="1692.69" width="46.27" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="34" y="1749.69" width="46.27" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="34" y="1806.69" width="46" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="34" y="1863.69" width="46.27" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="34" y="1920.69" width="46.27" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="34" y="1977.69" width="46.27" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="34" y="2034.69" width="46.27" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+</g>
+<g id="illustration">
+<title>图形与坐标</title>
+<g id="icon0">
+<title>图标</title>
+<g transform="translate(16 20)">
+<svg viewBox="0 0 36 36" aria-hidden="true" stroke="none" fill="rgb(0, 0, 0)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" width="28" height="28" x="0" y="0">
+<rect width="36" height="36" rx="11" fill="rgb(113, 61, 127)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<path d="M7 23 L14 14 L20 20 L28 10" stroke="rgb(240, 215, 250)" stroke-width="3px" fill="none" opacity="1" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</path>
+<circle cx="27" cy="10" r="3" fill="rgb(255, 255, 255)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</circle>
+</svg>
+</g>
+</g>
+<g id="plot">
+<title>逐次响应耗时</title>
+<g transform="translate(31 908.14)">
+<svg viewBox="0 0 326 362" stroke="none" fill="rgb(0, 0, 0)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" width="328" height="356.44" x="0" y="0">
+<text x="0" y="20" text-anchor="start" stroke="none" fill="rgb(24, 35, 50)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" font-size="12px" font-weight="400">R01</text>
+<rect x="42" y="4" width="168" height="20" rx="5" fill="rgb(241, 234, 245)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<rect x="42" y="4" width="20.324697712621507" height="20" rx="5" fill="rgb(113, 61, 127)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<text x="324" y="20" text-anchor="end" stroke="none" fill="rgb(24, 35, 50)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" font-size="12px" font-weight="700">12.34</text>
+<text x="0" y="53" text-anchor="start" stroke="none" fill="rgb(24, 35, 50)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" font-size="12px" font-weight="400">R04</text>
+<rect x="42" y="37" width="168" height="20" rx="5" fill="rgb(241, 234, 245)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<rect x="42" y="37" width="28.01563579763659" height="20" rx="5" fill="rgb(174, 133, 191)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<text x="324" y="53" text-anchor="end" stroke="none" fill="rgb(24, 35, 50)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" font-size="12px" font-weight="700">17.01</text>
+<text x="0" y="86" text-anchor="start" stroke="none" fill="rgb(24, 35, 50)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" font-size="12px" font-weight="400">R02</text>
+<rect x="42" y="70" width="168" height="20" rx="5" fill="rgb(241, 234, 245)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<rect x="42" y="70" width="0" height="20" rx="5" fill="rgb(174, 133, 191)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<text x="324" y="86" text-anchor="end" stroke="none" fill="rgb(24, 35, 50)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" font-size="12px" font-weight="700">0.00</text>
+<text x="0" y="119" text-anchor="start" stroke="none" fill="rgb(24, 35, 50)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" font-size="12px" font-weight="400">R06</text>
+<rect x="42" y="103" width="168" height="20" rx="5" fill="rgb(241, 234, 245)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<rect x="42" y="103" width="168" height="20" rx="5" fill="rgb(174, 133, 191)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<text x="324" y="119" text-anchor="end" stroke="none" fill="rgb(24, 35, 50)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" font-size="12px" font-weight="700">102.00</text>
+<text x="0" y="152" text-anchor="start" stroke="none" fill="rgb(24, 35, 50)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" font-size="12px" font-weight="400">R05</text>
+<rect x="42" y="136" width="168" height="20" rx="5" fill="rgb(241, 234, 245)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<rect x="42" y="136" width="31.259516846664795" height="20" rx="5" fill="rgb(174, 133, 191)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<text x="324" y="152" text-anchor="end" stroke="none" fill="rgb(24, 35, 50)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" font-size="12px" font-weight="700">18.98</text>
+<text x="0" y="185" text-anchor="start" stroke="none" fill="rgb(24, 35, 50)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" font-size="12px" font-weight="400">R07</text>
+<rect x="42" y="169" width="168" height="20" rx="5" fill="rgb(241, 234, 245)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<rect x="42" y="169" width="27.517400703789917" height="20" rx="5" fill="rgb(174, 133, 191)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<text x="324" y="185" text-anchor="end" stroke="none" fill="rgb(24, 35, 50)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" font-size="12px" font-weight="700">16.71</text>
+<text x="0" y="218" text-anchor="start" stroke="none" fill="rgb(24, 35, 50)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" font-size="12px" font-weight="400">R03</text>
+<rect x="42" y="202" width="168" height="20" rx="5" fill="rgb(241, 234, 245)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<rect x="42" y="202" width="0" height="20" rx="5" fill="rgb(174, 133, 191)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<text x="324" y="218" text-anchor="end" stroke="none" fill="rgb(24, 35, 50)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" font-size="12px" font-weight="700">缺测</text>
+<text x="0" y="251" text-anchor="start" stroke="none" fill="rgb(24, 35, 50)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" font-size="12px" font-weight="400">R08</text>
+<rect x="42" y="235" width="168" height="20" rx="5" fill="rgb(241, 234, 245)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<rect x="42" y="235" width="8.564702439678431" height="20" rx="5" fill="rgb(174, 133, 191)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<text x="324" y="251" text-anchor="end" stroke="none" fill="rgb(24, 35, 50)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" font-size="12px" font-weight="700">5.20</text>
+<text x="0" y="284" text-anchor="start" stroke="none" fill="rgb(24, 35, 50)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" font-size="12px" font-weight="400">R09</text>
+<rect x="42" y="268" width="168" height="20" rx="5" fill="rgb(241, 234, 245)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<rect x="42" y="268" width="110.3907791566476" height="20" rx="5" fill="rgb(174, 133, 191)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<text x="324" y="284" text-anchor="end" stroke="none" fill="rgb(24, 35, 50)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" font-size="12px" font-weight="700">67.02</text>
+<text x="0" y="317" text-anchor="start" stroke="none" fill="rgb(24, 35, 50)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" font-size="12px" font-weight="400">R10</text>
+<rect x="42" y="301" width="168" height="20" rx="5" fill="rgb(241, 234, 245)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<rect x="42" y="301" width="14.881170488941276" height="20" rx="5" fill="rgb(174, 133, 191)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<text x="324" y="317" text-anchor="end" stroke="none" fill="rgb(24, 35, 50)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" font-size="12px" font-weight="700">9.04</text>
+<text x="42" y="356" text-anchor="start" stroke="none" fill="rgb(24, 35, 50)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" font-size="12px" font-weight="400">0</text>
+<text x="324" y="356" text-anchor="end" stroke="none" fill="rgb(24, 35, 50)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" font-size="12px" font-weight="400">耗时 / ms</text>
+</svg>
+</g>
+</g>
+</g>
+<g id="labels">
+<title>文本与标注</title>
+<text x="51" y="38.5" font-size="12" font-weight="650" fill="#713d7f" textLength="67.14" lengthAdjust="spacingAndGlyphs">AUDIT / 03</text>
+<text x="255.92" y="38.5" font-size="12" font-weight="400" fill="#35465a" textLength="60.08" lengthAdjust="spacingAndGlyphs">复盘检查 ↗</text>
+<text x="335" y="39.36" font-size="14" font-weight="650" fill="#713d7f" textLength="28" lengthAdjust="spacingAndGlyphs">复位</text>
+<text x="16" y="115.4" font-size="29" font-weight="650" fill="#713d7f" textLength="143.48" lengthAdjust="spacingAndGlyphs">访问核算簿</text>
+<text x="16" y="146.55" font-size="13" font-weight="400" fill="#35465a" textLength="338" lengthAdjust="spacingAndGlyphs">核对每一次访问的耗时，从图表追溯到可重新导入的原始小</text>
+<text x="16" y="166.69" font-size="13" font-weight="400" fill="#35465a" textLength="26" lengthAdjust="spacingAndGlyphs">数。</text>
+<text x="31" y="232.48" font-size="18" font-weight="650" fill="#713d7f" textLength="72" lengthAdjust="spacingAndGlyphs">核算范围</text>
+<text x="206" y="231.59" font-size="14" font-weight="650" fill="#713d7f" textLength="56" lengthAdjust="spacingAndGlyphs">跨日样本</text>
+<text x="292" y="231.59" font-size="14" font-weight="650" fill="#713d7f" textLength="56" lengthAdjust="spacingAndGlyphs">清空筛选</text>
+<text x="31" y="275.83" font-size="13" font-weight="400" fill="#35465a" textLength="26" lengthAdjust="spacingAndGlyphs">来源</text>
+<text x="199" y="275.83" font-size="13" font-weight="400" fill="#35465a" textLength="26" lengthAdjust="spacingAndGlyphs">访客</text>
+<text x="31" y="347.98" font-size="13" font-weight="400" fill="#35465a" textLength="91" lengthAdjust="spacingAndGlyphs">搜索路径或编号</text>
+<text x="31" y="428.37" font-size="13" font-weight="400" fill="#35465a" textLength="91" lengthAdjust="spacingAndGlyphs">起始时间（含）</text>
+<text x="31" y="503.76" font-size="13" font-weight="400" fill="#35465a" textLength="104" lengthAdjust="spacingAndGlyphs">结束时间（不含）</text>
+<text x="31" y="579.15" font-size="13" font-weight="400" fill="#35465a" textLength="189.63" lengthAdjust="spacingAndGlyphs">UTC　·　间隔 ≥ 30 分钟另计会话</text>
+<text x="25" y="639.69" font-size="11" font-weight="650" fill="white" textLength="54.95" lengthAdjust="spacingAndGlyphs">访问量 / 次</text>
+<text x="25" y="667.53" font-size="23" font-weight="650" fill="white" textLength="25.31" lengthAdjust="spacingAndGlyphs">10</text>
+<text x="146.33" y="639.69" font-size="11" font-weight="650" fill="#713d7f" textLength="43.95" lengthAdjust="spacingAndGlyphs">访客 / 人</text>
+<text x="146.33" y="667.53" font-size="23" font-weight="650" fill="#713d7f" textLength="12.66" lengthAdjust="spacingAndGlyphs">5</text>
+<text x="267.66" y="639.69" font-size="11" font-weight="650" fill="#713d7f" textLength="43.95" lengthAdjust="spacingAndGlyphs">会话 / 段</text>
+<text x="267.66" y="667.53" font-size="23" font-weight="650" fill="#713d7f" textLength="12.66" lengthAdjust="spacingAndGlyphs">7</text>
+<text x="31" y="744.87" font-size="18" font-weight="650" fill="#713d7f" textLength="72" lengthAdjust="spacingAndGlyphs">精度核对</text>
+<text x="192" y="743.98" font-size="14" font-weight="650" fill="white" textLength="70" lengthAdjust="spacingAndGlyphs">导出后重读</text>
+<text x="292" y="743.98" font-size="14" font-weight="650" fill="#713d7f" textLength="56" lengthAdjust="spacingAndGlyphs">显示原文</text>
+<text x="31" y="789.83" font-size="14" font-weight="400" fill="#35465a" textLength="308" lengthAdjust="spacingAndGlyphs">显示采用两位小数，下载保留原文。空白不参与均</text>
+<text x="31" y="811.51" font-size="14" font-weight="400" fill="#35465a" textLength="81.39" lengthAdjust="spacingAndGlyphs">值，0 参与。</text>
+<text x="31" y="884.33" font-size="18" font-weight="650" fill="#713d7f" textLength="108" lengthAdjust="spacingAndGlyphs">逐次响应耗时</text>
+<text x="191" y="882.6" font-size="13" font-weight="650" fill="#713d7f" textLength="158" lengthAdjust="spacingAndGlyphs">均值 27.59 ms · 9 个有效值</text>
+<text x="47" y="1307.78" font-size="14" font-weight="400" fill="#35465a" textLength="303.84" lengthAdjust="spacingAndGlyphs">R01　2026-07-08 23:45 UTC　/　V01　/report　</text>
+<text x="47" y="1329.47" font-size="14" font-weight="400" fill="#35465a" textLength="72.09" lengthAdjust="spacingAndGlyphs">·　12.34 ms</text>
+<text x="31" y="1419.2" font-size="18" font-weight="650" fill="#713d7f" textLength="72" lengthAdjust="spacingAndGlyphs">事件明细</text>
+<text x="262.84" y="1418.31" font-size="14" font-weight="650" fill="white" textLength="85.16" lengthAdjust="spacingAndGlyphs">导出筛选 CSV</text>
+<text x="31" y="1462.55" font-size="13" font-weight="400" fill="#35465a" textLength="205.91" lengthAdjust="spacingAndGlyphs">按 UTC 升序 · 点编号高亮　/　10 条</text>
+<text x="34" y="1499.89" font-size="12" font-weight="650" fill="#713d7f" textLength="24" lengthAdjust="spacingAndGlyphs">编号</text>
+<text x="98.98" y="1499.89" font-size="12" font-weight="650" fill="#713d7f" textLength="59.95" lengthAdjust="spacingAndGlyphs">日期 / 时间</text>
+<text x="180.98" y="1499.89" font-size="12" font-weight="650" fill="#713d7f" textLength="24" lengthAdjust="spacingAndGlyphs">访客</text>
+<text x="218.28" y="1499.89" font-size="12" font-weight="650" fill="#713d7f" textLength="59.95" lengthAdjust="spacingAndGlyphs">来源 / 路径</text>
+<text x="300.28" y="1499.89" font-size="12" font-weight="650" fill="#713d7f" textLength="43.59" lengthAdjust="spacingAndGlyphs">耗时 ms</text>
+<text x="45" y="1547.04" font-size="14" font-weight="650" fill="white" textLength="24.27" lengthAdjust="spacingAndGlyphs">R01</text>
+<text x="98.98" y="1536.89" font-size="12" font-weight="400" fill="#35465a" textLength="30.69" lengthAdjust="spacingAndGlyphs">07-08</text>
+<text x="98.98" y="1555.49" font-size="12" font-weight="400" fill="#35465a" textLength="28.48" lengthAdjust="spacingAndGlyphs">23:45</text>
+<text x="180.98" y="1546.19" font-size="12" font-weight="400" fill="#35465a" textLength="20.39" lengthAdjust="spacingAndGlyphs">V01</text>
+<text x="218.28" y="1536.89" font-size="12" font-weight="400" fill="#35465a" textLength="36" lengthAdjust="spacingAndGlyphs">桌面端</text>
+<text x="218.28" y="1555.49" font-size="12" font-weight="400" fill="#35465a" textLength="37.45" lengthAdjust="spacingAndGlyphs">/report</text>
+<text x="300.28" y="1546.19" font-size="12" font-weight="400" fill="#35465a" textLength="28.48" lengthAdjust="spacingAndGlyphs">12.34</text>
+<text x="45" y="1604.04" font-size="14" font-weight="650" fill="#713d7f" textLength="24.27" lengthAdjust="spacingAndGlyphs">R04</text>
+<text x="98.98" y="1593.89" font-size="12" font-weight="400" fill="#35465a" textLength="30.69" lengthAdjust="spacingAndGlyphs">07-08</text>
+<text x="98.98" y="1612.49" font-size="12" font-weight="400" fill="#35465a" textLength="28.48" lengthAdjust="spacingAndGlyphs">23:50</text>
+<text x="180.98" y="1603.19" font-size="12" font-weight="400" fill="#35465a" textLength="20.39" lengthAdjust="spacingAndGlyphs">V02</text>
+<text x="218.28" y="1593.89" font-size="12" font-weight="400" fill="#35465a" textLength="36" lengthAdjust="spacingAndGlyphs">桌面端</text>
+<text x="218.28" y="1612.49" font-size="12" font-weight="400" fill="#35465a" textLength="38.73" lengthAdjust="spacingAndGlyphs">/review</text>
+<text x="300.28" y="1603.19" font-size="12" font-weight="400" fill="#35465a" textLength="28.48" lengthAdjust="spacingAndGlyphs">17.01</text>
+<text x="45" y="1661.04" font-size="14" font-weight="650" fill="#713d7f" textLength="24.27" lengthAdjust="spacingAndGlyphs">R02</text>
+<text x="98.98" y="1650.89" font-size="12" font-weight="400" fill="#35465a" textLength="30.69" lengthAdjust="spacingAndGlyphs">07-08</text>
+<text x="98.98" y="1669.49" font-size="12" font-weight="400" fill="#35465a" textLength="28.48" lengthAdjust="spacingAndGlyphs">23:55</text>
+<text x="180.98" y="1660.19" font-size="12" font-weight="400" fill="#35465a" textLength="20.39" lengthAdjust="spacingAndGlyphs">V01</text>
+<text x="218.28" y="1650.89" font-size="12" font-weight="400" fill="#35465a" textLength="36" lengthAdjust="spacingAndGlyphs">桌面端</text>
+<text x="218.28" y="1669.49" font-size="12" font-weight="400" fill="#35465a" textLength="38.73" lengthAdjust="spacingAndGlyphs">/review</text>
+<text x="300.28" y="1660.19" font-size="12" font-weight="400" fill="#35465a" textLength="22.02" lengthAdjust="spacingAndGlyphs">0.00</text>
+<text x="45" y="1718.04" font-size="14" font-weight="650" fill="#713d7f" textLength="24.27" lengthAdjust="spacingAndGlyphs">R06</text>
+<text x="98.98" y="1707.89" font-size="12" font-weight="400" fill="#35465a" textLength="30.69" lengthAdjust="spacingAndGlyphs">07-09</text>
+<text x="98.98" y="1726.49" font-size="12" font-weight="400" fill="#35465a" textLength="28.48" lengthAdjust="spacingAndGlyphs">00:09</text>
+<text x="180.98" y="1717.19" font-size="12" font-weight="400" fill="#35465a" textLength="20.39" lengthAdjust="spacingAndGlyphs">V03</text>
+<text x="218.28" y="1707.89" font-size="12" font-weight="400" fill="#35465a" textLength="36" lengthAdjust="spacingAndGlyphs">平板端</text>
+<text x="218.28" y="1726.49" font-size="12" font-weight="400" fill="#35465a" textLength="29.67" lengthAdjust="spacingAndGlyphs">/print</text>
+<text x="300.28" y="1717.19" font-size="12" font-weight="400" fill="#35465a" textLength="34.95" lengthAdjust="spacingAndGlyphs">102.00</text>
+<text x="45" y="1775.04" font-size="14" font-weight="650" fill="#713d7f" textLength="24.27" lengthAdjust="spacingAndGlyphs">R05</text>
+<text x="98.98" y="1764.89" font-size="12" font-weight="400" fill="#35465a" textLength="30.69" lengthAdjust="spacingAndGlyphs">07-09</text>
+<text x="98.98" y="1783.49" font-size="12" font-weight="400" fill="#35465a" textLength="28.48" lengthAdjust="spacingAndGlyphs">00:20</text>
+<text x="180.98" y="1774.19" font-size="12" font-weight="400" fill="#35465a" textLength="20.39" lengthAdjust="spacingAndGlyphs">V02</text>
+<text x="218.28" y="1764.89" font-size="12" font-weight="400" fill="#35465a" textLength="36" lengthAdjust="spacingAndGlyphs">手机端</text>
+<text x="218.28" y="1783.49" font-size="12" font-weight="400" fill="#35465a" textLength="37.45" lengthAdjust="spacingAndGlyphs">/report</text>
+<text x="300.28" y="1774.19" font-size="12" font-weight="400" fill="#35465a" textLength="28.48" lengthAdjust="spacingAndGlyphs">18.98</text>
+<text x="45" y="1832.04" font-size="14" font-weight="650" fill="#713d7f" textLength="24" lengthAdjust="spacingAndGlyphs">R07</text>
+<text x="98.98" y="1821.89" font-size="12" font-weight="400" fill="#35465a" textLength="30.69" lengthAdjust="spacingAndGlyphs">07-09</text>
+<text x="98.98" y="1840.49" font-size="12" font-weight="400" fill="#35465a" textLength="28.48" lengthAdjust="spacingAndGlyphs">00:29</text>
+<text x="180.98" y="1831.19" font-size="12" font-weight="400" fill="#35465a" textLength="20.39" lengthAdjust="spacingAndGlyphs">V03</text>
+<text x="218.28" y="1821.89" font-size="12" font-weight="400" fill="#35465a" textLength="36" lengthAdjust="spacingAndGlyphs">平板端</text>
+<text x="218.28" y="1840.49" font-size="12" font-weight="400" fill="#35465a" textLength="37.45" lengthAdjust="spacingAndGlyphs">/report</text>
+<text x="300.28" y="1831.19" font-size="12" font-weight="400" fill="#35465a" textLength="28.48" lengthAdjust="spacingAndGlyphs">16.71</text>
+<text x="45" y="1889.04" font-size="14" font-weight="650" fill="#713d7f" textLength="24.27" lengthAdjust="spacingAndGlyphs">R03</text>
+<text x="98.98" y="1878.89" font-size="12" font-weight="400" fill="#35465a" textLength="30.69" lengthAdjust="spacingAndGlyphs">07-09</text>
+<text x="98.98" y="1897.49" font-size="12" font-weight="400" fill="#35465a" textLength="28.48" lengthAdjust="spacingAndGlyphs">00:30</text>
+<text x="180.98" y="1888.19" font-size="12" font-weight="400" fill="#35465a" textLength="20.39" lengthAdjust="spacingAndGlyphs">V01</text>
+<text x="218.28" y="1878.89" font-size="12" font-weight="400" fill="#35465a" textLength="36" lengthAdjust="spacingAndGlyphs">手机端</text>
+<text x="218.28" y="1897.49" font-size="12" font-weight="400" fill="#35465a" textLength="29.67" lengthAdjust="spacingAndGlyphs">/print</text>
+<text x="300.28" y="1888.19" font-size="12" font-weight="400" fill="#35465a" textLength="24" lengthAdjust="spacingAndGlyphs">缺测</text>
+<text x="45" y="1946.04" font-size="14" font-weight="650" fill="#713d7f" textLength="24.27" lengthAdjust="spacingAndGlyphs">R08</text>
+<text x="98.98" y="1935.89" font-size="12" font-weight="400" fill="#35465a" textLength="30.69" lengthAdjust="spacingAndGlyphs">07-09</text>
+<text x="98.98" y="1954.49" font-size="12" font-weight="400" fill="#35465a" textLength="28.48" lengthAdjust="spacingAndGlyphs">00:46</text>
+<text x="180.98" y="1945.19" font-size="12" font-weight="400" fill="#35465a" textLength="20.39" lengthAdjust="spacingAndGlyphs">V04</text>
+<text x="218.28" y="1935.89" font-size="12" font-weight="400" fill="#35465a" textLength="36" lengthAdjust="spacingAndGlyphs">桌面端</text>
+<text x="218.28" y="1954.49" font-size="12" font-weight="400" fill="#35465a" textLength="29.67" lengthAdjust="spacingAndGlyphs">/print</text>
+<text x="300.28" y="1945.19" font-size="12" font-weight="400" fill="#35465a" textLength="22.02" lengthAdjust="spacingAndGlyphs">5.20</text>
+<text x="45" y="2003.04" font-size="14" font-weight="650" fill="#713d7f" textLength="24.27" lengthAdjust="spacingAndGlyphs">R09</text>
+<text x="98.98" y="1992.89" font-size="12" font-weight="400" fill="#35465a" textLength="30.69" lengthAdjust="spacingAndGlyphs">07-09</text>
+<text x="98.98" y="2011.49" font-size="12" font-weight="400" fill="#35465a" textLength="28.48" lengthAdjust="spacingAndGlyphs">01:00</text>
+<text x="180.98" y="2002.19" font-size="12" font-weight="400" fill="#35465a" textLength="20.39" lengthAdjust="spacingAndGlyphs">V05</text>
+<text x="218.28" y="1992.89" font-size="12" font-weight="400" fill="#35465a" textLength="36" lengthAdjust="spacingAndGlyphs">手机端</text>
+<text x="218.28" y="2011.49" font-size="12" font-weight="400" fill="#35465a" textLength="38.73" lengthAdjust="spacingAndGlyphs">/review</text>
+<text x="300.28" y="2002.19" font-size="12" font-weight="400" fill="#35465a" textLength="28.48" lengthAdjust="spacingAndGlyphs">67.02</text>
+<text x="45" y="2060.04" font-size="14" font-weight="650" fill="#713d7f" textLength="24.27" lengthAdjust="spacingAndGlyphs">R10</text>
+<text x="98.98" y="2049.89" font-size="12" font-weight="400" fill="#35465a" textLength="30.69" lengthAdjust="spacingAndGlyphs">07-09</text>
+<text x="98.98" y="2068.49" font-size="12" font-weight="400" fill="#35465a" textLength="28.48" lengthAdjust="spacingAndGlyphs">01:07</text>
+<text x="180.98" y="2059.19" font-size="12" font-weight="400" fill="#35465a" textLength="20.39" lengthAdjust="spacingAndGlyphs">V04</text>
+<text x="218.28" y="2049.89" font-size="12" font-weight="400" fill="#35465a" textLength="36" lengthAdjust="spacingAndGlyphs">平板端</text>
+<text x="218.28" y="2068.49" font-size="12" font-weight="400" fill="#35465a" textLength="38.73" lengthAdjust="spacingAndGlyphs">/review</text>
+<text x="300.28" y="2059.19" font-size="12" font-weight="400" fill="#35465a" textLength="22.02" lengthAdjust="spacingAndGlyphs">9.04</text>
+<text x="45.83" y="2145.89" font-size="14" font-weight="650" fill="#713d7f" textLength="98" lengthAdjust="spacingAndGlyphs">导入与异常检查</text>
+<text x="16" y="2204.98" font-size="13" font-weight="400" fill="#35465a" textLength="277.83" lengthAdjust="spacingAndGlyphs">网站流量 · 困难　/　合成样本　·　仅在本机运行</text>
+</g>
+</svg>

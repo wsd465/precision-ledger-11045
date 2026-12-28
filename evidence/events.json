@@ -1,0 +1,380 @@
+{
+  "baseline": {
+    "records": [
+      {
+        "id": "B01",
+        "op": "visitor",
+        "value": "V01",
+        "changed": [
+          "pv",
+          "uv",
+          "sessions",
+          "ids",
+          "values"
+        ],
+        "checks": [
+          {
+            "field": "pv",
+            "target": 3,
+            "value": 3,
+            "delta": 0
+          },
+          {
+            "field": "uv",
+            "target": 1,
+            "value": 1,
+            "delta": 0
+          },
+          {
+            "field": "sessions",
+            "target": 2,
+            "value": 2,
+            "delta": 0
+          },
+          {
+            "field": "ids",
+            "target": "R01,R02,R03",
+            "value": "R01,R02,R03",
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "pv": 3,
+          "uv": 1,
+          "sessions": 2,
+          "ids": "R01,R02,R03",
+          "values": "12.3400|0|NA",
+          "selected": "R01",
+          "queued": 0,
+          "position": 0,
+          "paused": false,
+          "roundtrip": "",
+          "swapped": false
+        }
+      },
+      {
+        "id": "B02",
+        "op": "search",
+        "value": "none",
+        "changed": [
+          "pv",
+          "uv",
+          "sessions",
+          "ids",
+          "values",
+          "selected"
+        ],
+        "checks": [
+          {
+            "field": "pv",
+            "target": 0,
+            "value": 0,
+            "delta": 0
+          },
+          {
+            "field": "uv",
+            "target": 0,
+            "value": 0,
+            "delta": 0
+          },
+          {
+            "field": "sessions",
+            "target": 0,
+            "value": 0,
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "pv": 0,
+          "uv": 0,
+          "sessions": 0,
+          "ids": "",
+          "values": "",
+          "selected": "",
+          "queued": 0,
+          "position": 0,
+          "paused": false,
+          "roundtrip": "",
+          "swapped": false
+        }
+      },
+      {
+        "id": "B03",
+        "op": "clear",
+        "value": null,
+        "changed": [
+          "pv",
+          "uv",
+          "sessions",
+          "ids",
+          "values",
+          "selected"
+        ],
+        "checks": [
+          {
+            "field": "pv",
+            "target": 10,
+            "value": 10,
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "pv": 10,
+          "uv": 5,
+          "sessions": 7,
+          "ids": "R01,R04,R02,R06,R05,R07,R03,R08,R09,R10",
+          "values": "12.3400|17.009500|0|102.000041|18.979|16.707|NA|5.2|67.023|9.035",
+          "selected": "R01",
+          "queued": 0,
+          "position": 0,
+          "paused": false,
+          "roundtrip": "",
+          "swapped": false
+        }
+      },
+      {
+        "id": "B04",
+        "op": "visitor",
+        "value": "V02",
+        "changed": [
+          "pv",
+          "uv",
+          "sessions",
+          "ids",
+          "values",
+          "selected"
+        ],
+        "checks": [
+          {
+            "field": "pv",
+            "target": 2,
+            "value": 2,
+            "delta": 0
+          },
+          {
+            "field": "sessions",
+            "target": 2,
+            "value": 2,
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "pv": 2,
+          "uv": 1,
+          "sessions": 2,
+          "ids": "R04,R05",
+          "values": "17.009500|18.979",
+          "selected": "R04",
+          "queued": 0,
+          "position": 0,
+          "paused": false,
+          "roundtrip": "",
+          "swapped": false
+        }
+      }
+    ],
+    "first": null,
+    "stable": true
+  },
+  "variation": {
+    "records": [
+      {
+        "id": "V01",
+        "op": "channel",
+        "value": "桌面端",
+        "changed": [
+          "pv",
+          "uv",
+          "sessions",
+          "ids",
+          "values"
+        ],
+        "checks": [
+          {
+            "field": "ids",
+            "target": "R01,R04,R02,R08",
+            "value": "R01,R04,R02,R08",
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "pv": 4,
+          "uv": 3,
+          "sessions": 3,
+          "ids": "R01,R04,R02,R08",
+          "values": "12.3400|17.009500|0|5.2",
+          "selected": "R01",
+          "queued": 0,
+          "position": 0,
+          "paused": false,
+          "roundtrip": "",
+          "swapped": false
+        }
+      },
+      {
+        "id": "V02",
+        "op": "precision",
+        "value": null,
+        "changed": [],
+        "checks": [
+          {
+            "field": "values",
+            "target": "12.3400|17.009500|0|5.2",
+            "value": "12.3400|17.009500|0|5.2",
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "pv": 4,
+          "uv": 3,
+          "sessions": 3,
+          "ids": "R01,R04,R02,R08",
+          "values": "12.3400|17.009500|0|5.2",
+          "selected": "R01",
+          "queued": 0,
+          "position": 0,
+          "paused": false,
+          "roundtrip": "",
+          "swapped": false
+        }
+      },
+      {
+        "id": "V03",
+        "op": "compare",
+        "value": null,
+        "changed": [
+          "roundtrip"
+        ],
+        "checks": [
+          {
+            "field": "roundtrip",
+            "target": "一致",
+            "value": "一致",
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "pv": 4,
+          "uv": 3,
+          "sessions": 3,
+          "ids": "R01,R04,R02,R08",
+          "values": "12.3400|17.009500|0|5.2",
+          "selected": "R01",
+          "queued": 0,
+          "position": 0,
+          "paused": false,
+          "roundtrip": "一致",
+          "swapped": false
+        }
+      },
+      {
+        "id": "V04",
+        "op": "visitor",
+        "value": "V01",
+        "changed": [
+          "pv",
+          "uv",
+          "sessions",
+          "ids",
+          "values",
+          "roundtrip"
+        ],
+        "checks": [
+          {
+            "field": "values",
+            "target": "12.3400|0",
+            "value": "12.3400|0",
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "pv": 2,
+          "uv": 1,
+          "sessions": 1,
+          "ids": "R01,R02",
+          "values": "12.3400|0",
+          "selected": "R01",
+          "queued": 0,
+          "position": 0,
+          "paused": false,
+          "roundtrip": "",
+          "swapped": false
+        }
+      },
+      {
+        "id": "V05",
+        "op": "clear",
+        "value": null,
+        "changed": [
+          "pv",
+          "uv",
+          "sessions",
+          "ids",
+          "values"
+        ],
+        "checks": [
+          {
+            "field": "pv",
+            "target": 10,
+            "value": 10,
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "pv": 10,
+          "uv": 5,
+          "sessions": 7,
+          "ids": "R01,R04,R02,R06,R05,R07,R03,R08,R09,R10",
+          "values": "12.3400|17.009500|0|102.000041|18.979|16.707|NA|5.2|67.023|9.035",
+          "selected": "R01",
+          "queued": 0,
+          "position": 0,
+          "paused": false,
+          "roundtrip": "",
+          "swapped": false
+        }
+      },
+      {
+        "id": "V06",
+        "op": "example",
+        "value": null,
+        "changed": [
+          "pv",
+          "uv",
+          "sessions",
+          "ids",
+          "values"
+        ],
+        "checks": [
+          {
+            "field": "values",
+            "target": "12.3400|0|NA",
+            "value": "12.3400|0|NA",
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "pv": 3,
+          "uv": 1,
+          "sessions": 2,
+          "ids": "R01,R02,R03",
+          "values": "12.3400|0|NA",
+          "selected": "R01",
+          "queued": 0,
+          "position": 0,
+          "paused": false,
+          "roundtrip": "",
+          "swapped": false
+        }
+      }
+    ],
+    "first": null,
+    "stable": true
+  },
+  "fault": {
+    "id": "B02",
+    "field": "pv",
+    "value": 0,
+    "target": "错误对照"
+  }
+}
